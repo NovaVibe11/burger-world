@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Burger World 🍔</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #8b0000;
+            color: white;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #ffcc70;
+            padding: 10px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .card {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #8b0000;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        button {
+            background-color: #ff9900;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff7700;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍔 Burger World 🍔</h1>
+    <p>The Home of Everything Hamburgers</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#fun">Fun Facts</a>
+</nav>
+
+<section id="about">
+    <h2>About Hamburgers</h2>
+    <div class="card">
+        <p>
+            Hamburgers are one of the most popular foods in the world.
+            They usually have a juicy beef patty inside a soft bun,
+            with toppings like cheese, lettuce, tomato, and pickles.
+        </p>
+    </div>
+</section>
+
+<section id="menu">
+    <h2>Our Favorite Burgers</h2>
+
+    <div class="card">
+        <h3>Classic Cheeseburger</h3>
+        <p>Beef patty, cheddar cheese, lettuce, tomato, ketchup.</p>
+    </div>
+
+    <div class="card">
+        <h3>Bacon Blast Burger</h3>
+        <p>Double beef, crispy bacon, melted cheese, special sauce.</p>
+    </div>
+
+    <div class="card">
+        <h3>Ultimate Mega Burger</h3>
+        <p>Triple patty, onion rings, BBQ sauce, and extra cheese!</p>
+    </div>
+</section>
+
+<section id="fun">
+    <h2>Fun Burger Fact</h2>
+    <div class="card">
+        <p id="fact">Click the button to see a random burger fact!</p>
+        <button onclick="newFact()">Get Fact</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Burger World | Made with ❤️ and 🍔</p>
+</footer>
+
+<script>
+    function newFact() {
+        const facts = [
+            "The largest hamburger ever made weighed over 2,000 pounds!",
+            "Cheeseburgers became popular in the 1920s.",
+            "Americans eat billions of burgers every year.",
+            "The word 'hamburger' comes from Hamburg, Germany."
+        ];
+
+        const randomIndex = Math.floor(Math.random() * facts.length);
+        document.getElementById("fact").innerText = facts[randomIndex];
+    }
+</script>
+
+</body>
+</html>
